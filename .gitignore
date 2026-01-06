@@ -1,0 +1,25 @@
+# 設定ファイル（機密情報を含む）
+config.php
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.temp
+
+# OS関連ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ関連
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# セッションファイル
+sessions/
+
